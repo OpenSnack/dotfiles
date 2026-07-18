@@ -1,0 +1,14 @@
+
+/* @define-color bar-bg rgba(32, 32, 36, 0.5); */
+@define-color bar-border rgba(149, 127, 184, 0.5);
+/* @define-color bar-border rgba(100, 78, 131, 0.8); */
+@define-color bar-bg rgba(100, 78, 131, 0.25);
+
+@define-color main-fg #DCD7BA;
+/* @define-color main-bg #16161D; */
+
+@define-color wb-act-fg #1F1F28;
+@define-color wb-act-bg #7E9CD8;
+
+@define-color wb-hvr-fg #DCD7BA;
+@define-color wb-hvr-bg #957FB8;

@@ -1,0 +1,8 @@
+{
+    "custom/dnd": {
+        "exec": "if [[ $(dunstctl is-paused) = true ]]; then echo 󰚣; else echo 󰍩; fi",
+        "on-click": "dunstctl set-paused toggle && pkill --signal SIGRTMIN+20 waybar",
+        "interval": 1,
+        "signal": 20
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "custom/cider": {
+    // note that this token is a local token. you'll have to generate your own in the cider UI
+    "exec": "node ~/.config/waybar/cider-waybar.js -t oavv69et1aqpz3ypfnqv9d2g",
+    "format": "{0}  ",
+    "rotate": 0,
+    "interval": 1,
+    "tooltip": false
+  }
+}

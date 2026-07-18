@@ -1,0 +1,58 @@
+{
+    "include": [
+        "$HOME/.local/share/waybar/modules/wlr-taskbar.json",
+        "$HOME/.local/share/waybar/modules/tray.json",
+        "$HOME/.local/share/waybar/modules/privacy.json",
+        "$HOME/.local/share/waybar/modules/wlr-taskbar#windows.json",
+        "$HOME/.local/share/waybar/modules/bluetooth.jsonc",
+        "$HOME/.local/share/waybar/modules/wlr-taskbar.jsonc",
+        "$HOME/.local/share/waybar/modules/network#bandwidth.jsonc",
+        "$HOME/.local/share/waybar/modules/hyprland-workspaces.jsonc",
+        "$HOME/.local/share/waybar/modules/battery.jsonc",
+        "$HOME/.local/share/waybar/modules/privacy.jsonc",
+        "$HOME/.local/share/waybar/modules/cpu.jsonc",
+        "$HOME/.local/share/waybar/modules/network.jsonc",
+        "$HOME/.local/share/waybar/modules/hyprland-workspaces#roman.jsonc",
+        "$HOME/.local/share/waybar/modules/power-profiles-daemon.jsonc",
+        "$HOME/.local/share/waybar/modules/mpd.jsonc",
+        "$HOME/.local/share/waybar/modules/mpris.jsonc",
+        "$HOME/.local/share/waybar/modules/tray.jsonc",
+        "$HOME/.local/share/waybar/modules/custom-hyprsunset.jsonc",
+        "$HOME/.local/share/waybar/modules/memory.jsonc",
+        "$HOME/.local/share/waybar/modules/idle_inhibitor.jsonc",
+        "$HOME/.local/share/waybar/modules/cava.jsonc",
+        "$HOME/.local/share/waybar/modules/group-mediaplayer.jsonc",
+        "$HOME/.local/share/waybar/modules/group-hide-tray.jsonc",
+        "$HOME/.local/share/waybar/modules/custom-display.jsonc",
+        "$HOME/.local/share/waybar/modules/custom-updates.jsonc",
+        "$HOME/.local/share/waybar/modules/backlight.jsonc",
+        "$HOME/.local/share/waybar/modules/clock.jsonc",
+        "$HOME/.local/share/waybar/modules/custom-cliphist.jsonc",
+        "$HOME/.local/share/waybar/modules/pulseaudio.jsonc",
+        "$HOME/.local/share/waybar/modules/hyprland-window.jsonc",
+        "$HOME/.local/share/waybar/modules/wlr-taskbar#windows.jsonc",
+        "$HOME/.local/share/waybar/modules/pulseaudio#microphone.jsonc",
+        "$HOME/.local/share/waybar/modules/hyprland-workspaces#kanji.jsonc",
+        "$HOME/.local/share/waybar/modules/temperature.jsonc",
+        "$HOME/.local/share/waybar/modules/custom-dnd.jsonc",
+        "$HOME/.local/share/waybar/modules/custom-cider.jsonc",
+        "$HOME/.local/share/waybar/modules/custom-special-workspace.jsonc"
+    ],
+    "wlr/taskbar": {
+        "icon-size": 16,
+        "icon-size-multiplier": 1.6
+    },
+    "tray": {
+        "icon-size": 16,
+        "icon-size-multiplier": 1.6
+    },
+    "privacy": {
+        "icon-size": 10,
+        "icon-size-multiplier": 1
+    },
+    "wlr/taskbar#windows": {
+        "icon-size": 16,
+        "icon-size-multiplier": 1.6
+    },
+    "position": "top"
+}

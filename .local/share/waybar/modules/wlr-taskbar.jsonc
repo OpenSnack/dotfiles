@@ -1,0 +1,27 @@
+{
+    "wlr/taskbar": {
+        "all-outputs": true,
+        "active-first": false,
+        "markup": true,
+        "format": "{icon}",
+        "rotate": 0,
+        "spacing": 20,
+        "tooltip-format": "{title} | {app_id}",
+        "on-click": "activate",
+        "on-click-right": "fullscreen",
+        "on-click-middle": "close",
+        "class": "no-margin-padding",
+        "ignore-list": [
+            "annotate_toolbar", // zoom extra windows
+            "org.kde.dolphin",
+            "com.mitchellh.ghostty"
+        ],
+        "app_ids-mapping": {
+            "firefoxdeveloperedition": "firefox-developer-edition",
+            "firefoxnightly": "firefox-nightly"
+        },
+        "rewrite": {
+            "Firefox Web Browser": "Firefox"
+        }
+    }
+}

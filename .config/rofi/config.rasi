@@ -1,0 +1,22 @@
+
+@theme "/usr/share/rofi/themes/Monokai.rasi"
+
+
+* {
+    separatorcolor: rgba ( 149, 127, 184, 50 % );
+    selected-normal-background:  rgba ( 149, 127, 184, 25 % );
+    background: rgba ( 25, 23, 28, 90 % );
+}
+
+window {
+    border-radius: 5px;
+    border-color: rgba ( 149, 127, 184, 100 % );
+}
+
+scrollbar {
+    handle-color: rgba ( 149, 127, 184, 50 % );
+}
+
+listview {
+    dynamic: true;
+}

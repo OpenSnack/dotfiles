@@ -1,0 +1,97 @@
+[general]
+destination = "$HOME/.config/hypr/monitors.lua"
+debounce_time_ms = 250
+
+[notifications]
+disabled = true
+
+[hot_reload_section]
+debounce_time_ms = 250
+
+[power_events]
+
+[power_events.dbus_query_object]
+path = "/org/freedesktop/UPower/devices/line_power_ACAD"
+
+[[power_events.dbus_signal_match_rules]]
+object_path = "/org/freedesktop/UPower/devices/line_power_ACAD"
+
+[profiles.work_lid]
+config_file = "hyprconfigs/work_lid.go.tmpl"
+config_file_type = "template"
+
+[[profiles.work_lid.conditions.required_monitors]]
+description = "BOE NE135A1M-NY1"
+monitor_tag = "monitor0"
+
+[[profiles.work_lid.conditions.required_monitors]]
+description = "Dell Inc. DELL U2723QE 2XTQ7H3"
+monitor_tag = "monitor1"
+
+[[profiles.work_lid.conditions.required_monitors]]
+description = "Dell Inc. DELL U2723QE 7P9TYN3"
+monitor_tag = "monitor2"
+
+[profiles.laptop_only]
+config_file = "hyprconfigs/laptop_only.go.tmpl"
+config_file_type = "template"
+
+[[profiles.laptop_only.conditions.required_monitors]]
+description = "BOE NE135A1M-NY1"
+monitor_tag = "monitor0"
+
+
+#[profiles.standing_desk]
+#config_file = "hyprconfigs/standing_desk.go.tmpl"
+#config_file_type = "template"
+#[profiles.standing_desk.conditions]
+
+#[[profiles.standing_desk.conditions.required_monitors]]
+#description = "BOE NE135A1M-NY1"
+#monitor_tag = "monitor0"
+
+#[[profiles.standing_desk.conditions.required_monitors]]
+#description = "Ancor Communications Inc ASUS MX239 F9LMTJ019662"
+#monitor_tag = "monitor1"
+
+
+[profiles.standing_tv]
+config_file = "hyprconfigs/standing_tv.go.tmpl"
+config_file_type = "template"
+[profiles.standing_tv.conditions]
+
+[[profiles.standing_tv.conditions.required_monitors]]
+description = "BOE NE135A1M-NY1"
+monitor_tag = "monitor0"
+
+[[profiles.standing_tv.conditions.required_monitors]]
+description = "Sony SONY TV  *30 0x01010101"
+monitor_tag = "monitor1"
+
+
+[profiles.craigs_office]
+config_file = "hyprconfigs/craigs_office.go.tmpl"
+config_file_type = "template"
+[profiles.craigs_office.conditions]
+
+[[profiles.craigs_office.conditions.required_monitors]]
+description = "BOE NE135A1M-NY1"
+monitor_tag = "monitor0"
+
+[[profiles.craigs_office.conditions.required_monitors]]
+description = "Dell Inc. DELL S3425DW 4G5PF94"
+monitor_tag = "monitor1"
+
+
+[profiles.pod_front_left]
+config_file = "hyprconfigs/pod_front_left.go.tmpl"
+config_file_type = "template"
+[profiles.pod_front_left.conditions]
+
+[[profiles.pod_front_left.conditions.required_monitors]]
+description = "BOE NE135A1M-NY1"
+monitor_tag = "monitor0"
+
+[[profiles.pod_front_left.conditions.required_monitors]]
+description = "Dell Inc. DELL U2723QE 5T9LGH3"
+monitor_tag = "monitor1"

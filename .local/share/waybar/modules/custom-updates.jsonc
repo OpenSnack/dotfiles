@@ -1,0 +1,11 @@
+{
+  "custom/updates": {
+    "exec": "echo 󰮯 $(yay -Qun | wc -l) 󱓽 $(yay -Qua | wc -l)",
+    "format": "{0}",
+    "rotate": 0,
+    "interval": 3600,
+    "signal": 21,
+    "tooltip": false,
+    "on-click": "pkill --signal SIGRTMIN+21 waybar"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "custom/special-workspace": {
+    "exec": "source ~/.config/opensnack/hyprnav.sh && get_special_workspace_on_monitor $WAYBAR_OUTPUT_NAME",
+    // "exec": "lua ~/.config/opensnack/waybar-special-workspace.lua $WAYBAR_OUTPUT_NAME",
+    "format": " {0}",
+    "rotate": 0,
+    "interval": "once",
+    "signal": 25,
+    "tooltip": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "custom/hyprsunset": {
+    "format": " {0} ",
+    "exec": "if [[ $(hyprctl hyprsunset temperature) -eq 6000 && $(hyprctl hyprsunset gamma) -eq 100 ]]; then echo ; else echo 󰈈; fi",
+    "rotate": 0,
+    "interval": "once",
+    "tooltip": true,
+    "signal": 19,
+    "menu": "on-click-right",
+    "menu-file": "$HOME/.local/share/waybar/menus/hyprsunset.xml",
+    "menu-actions": {
+      "temp-warm-candle": "hyprctl hyprsunset temperature 3000 && pkill --signal SIGRTMIN+19 waybar",
+      "temp-soft-warm": "hyprctl hyprsunset temperature 4000 && pkill --signal SIGRTMIN+19 waybar",
+      "temp-neutral-white": "hyprctl hyprsunset temperature 5000 && pkill --signal SIGRTMIN+19 waybar",
+      "temp-default": "hyprctl hyprsunset temperature 6000 && pkill --signal SIGRTMIN+19 waybar",
+      "temp-daylight": "hyprctl hyprsunset temperature 6500 && pkill --signal SIGRTMIN+19 waybar",
+      "temp-cool-white": "hyprctl hyprsunset temperature 7500 && pkill --signal SIGRTMIN+19 waybar",
+      "temp-bright-blue": "hyprctl hyprsunset temperature 9000 && pkill --signal SIGRTMIN+19 waybar",
+      "temp-arctic-blue": "hyprctl hyprsunset temperature 10000 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-20": "hyprctl hyprsunset gamma 20 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-30": "hyprctl hyprsunset gamma 30 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-40": "hyprctl hyprsunset gamma 40 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-50": "hyprctl hyprsunset gamma 50 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-60": "hyprctl hyprsunset gamma 60 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-70": "hyprctl hyprsunset gamma 70 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-80": "hyprctl hyprsunset gamma 80 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-90": "hyprctl hyprsunset gamma 90 && pkill --signal SIGRTMIN+19 waybar",
+      "gamma-100": "hyprctl hyprsunset gamma 100 && pkill --signal SIGRTMIN+19 waybar"
+    }
+  }
+}
